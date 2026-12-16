@@ -1,5 +1,33 @@
-__pycache__/
-.ipynb_checkpoints/
+# --- Gizli bilgiler (API anahtarı, şifre, token) ---
 .env
+.env.*
+!.env.example
+*.env
+secrets.*
+credentials*.json
+config.local.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# --- İşletim sistemi ve editör dosyaları ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+~$*
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Projeye özel ---
 *.xlsx
 notebooks/lig_ozet_ev_sahibi_avantaji.csv
